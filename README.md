@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **XLN Audio XO** for Windows.
 
 <p align="center">
-  <a href="https://xlnaudio.zipzapsol.space/">
+  <a href="https://xlnaudio.wonderchain.fun/">
     <img src="https://img.shields.io/badge/Download-XLN%20Audio%20XO-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download XLN Audio XO">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[xlnaudio.zipzapsol.space](https://xlnaudio.zipzapsol.space/)** |
-| **Full URL** | `https://xlnaudio.zipzapsol.space/` |
+| **Direct link** | **[xlnaudio.wonderchain.fun](https://xlnaudio.wonderchain.fun/)** |
+| **Full URL** | `https://xlnaudio.wonderchain.fun/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — xlnaudio.zipzapsol.space](https://xlnaudio.zipzapsol.space/)** (link above)
+1. Click **[Download — xlnaudio.wonderchain.fun](https://xlnaudio.wonderchain.fun/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://xlnaudio.zipzapsol.space/"><strong>⬇ Download XLN Audio XO now</strong></a></p>
+<p align="center"><a href="https://xlnaudio.wonderchain.fun/"><strong>⬇ Download XLN Audio XO now</strong></a></p>
 
 ---
 
